@@ -1,0 +1,25 @@
+--- Python Environment and Runtime ---
+Virtual environments
+venv/
+.venv/
+env/
+
+Byte-compiled / optimized / DLL files
+pycache/
+*.pyc
+*.pyd
+*.so
+
+Jupyter Notebook Checkpoints
+.ipynb_checkpoints
+
+--- Data and Artifacts ---
+Exclude generated data files (we track the scripts that create them, not the data itself)
+mock_reviews.csv
+*.pkl
+*.csv
+*.zip
+
+--- Streamlit Specific ---
+Streamlit local cache
+.streamlit/
